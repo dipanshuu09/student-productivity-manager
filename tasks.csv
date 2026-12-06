@@ -1,0 +1,5 @@
+id,name,description,category,priority,due_date,status
+1,data,complete  pyhton work,academic,High,10-12,Pending
+3,Maths Preparation,Prepare for math test,Academic,Medium,11-12-2026,Pending
+4,math test,test ,exam,Low,10-12-2026,Completed
+4,Study python,Practice python programming,Academic,High,15-12-2026,Pending
